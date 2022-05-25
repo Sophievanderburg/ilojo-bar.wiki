@@ -13,7 +13,7 @@ Ilojo Bar or Casa do Fernandez was an iconic national monument in Lagos, Nigeria
 Design a virtual monument where Nigerian residents can learn about Ilojo bar.
 
 ### Reason for the assignment
-In 2016, Ilojo bar was demolished while the building was a national monument. The building has had a lot of impact on Lagos and what the area is like today. It is important that these stories are told and that the people of Lagos do not forget the history of their city. That's why Legacy asked us to create a virtual monument
+In 2016, Ilojo bar was demolished while the building was a national monument. The building has had a lot of impact on Lagos and what the area is like today. It is important that these stories are told and that the people of Lagos do not forget the history of their city. That's why Legacy asked us to create a virtual monument.
 
 ### Goal of the assignment
 The aim is to let as many people as possible know what impact Ilojo bar has had on Lagos. In this way, history can live on without the building still standing.
