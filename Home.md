@@ -1,3 +1,3 @@
-# 1. Debrief
-# 2. Progress
-# 3. 
+### 1. Debrief
+### 2. Progress
+### 3. Reflection
