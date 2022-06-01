@@ -1,1 +1,3 @@
-Welcome to the ilojo-bar wiki!
+# 1. Debrief
+# 2. Progress
+# 3. 
