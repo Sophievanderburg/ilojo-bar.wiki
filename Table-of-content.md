@@ -1,5 +1,3 @@
-[Table of content](https://github.com/Sophievanderburg/ilojo-bar/wiki)
-
 [Debrief](https://github.com/Sophievanderburg/ilojo-bar/wiki/Debrief)
 
 [The problem](https://github.com/Sophievanderburg/ilojo-bar/wiki/The-problem)
