@@ -1,4 +1,4 @@
-# final prototype
+# Final prototype
 
 <img width="200" alt="Screenshot 2022-06-23 at 13 43 24" src="https://user-images.githubusercontent.com/70900763/175290940-e4c28ef1-fd7b-4638-b2da-e1a6bd833ad3.png">
 <img width="200" alt="Screenshot 2022-06-23 at 13 53 03" src="https://user-images.githubusercontent.com/70900763/175292442-ab9354b8-695c-40f6-a2bd-4270daaafd4b.png">
@@ -8,7 +8,7 @@
 
 <img width="2000" alt="Screenshot 2022-06-23 at 13 50 30" src="https://user-images.githubusercontent.com/70900763/175292064-d842399c-8445-47cf-9c97-8c453645908d.png">
 
-## explanation prototype 
+## Explanation prototype 
 
 To give the user a good idea of ​​what the Ilojo Bar looked like, we made a gif of the 3D model that rotates slowly on the homepage. This allows people who have never seen the Ilojo Bar, for example, to get an idea of ​​what it looked like. When the user wants to know more about the Ilojo Bar, they can click on "go down in history".
 
