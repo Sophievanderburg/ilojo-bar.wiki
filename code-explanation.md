@@ -37,3 +37,5 @@ service you are working with.
 
 <img width="449" alt="Screenshot 2022-06-23 at 15 39 48" src="https://user-images.githubusercontent.com/70900763/175313037-6502211e-7fa5-461b-acfe-b50d9d803c80.png">
 
+# Npm Multer
+Multer is a middleware for handling the enctype ‘multipart/form- data’. The uploaded files are stored in the ‘req.files’ property.
