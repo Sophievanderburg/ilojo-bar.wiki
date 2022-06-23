@@ -1,6 +1,6 @@
 ## Product biography
 [productbiography-ilojobar-gwen.pdf](https://github.com/Sophievanderburg/ilojo-bar/files/8966280/productbiography-ilojobar-gwen.pdf)<br>
-[productbiography-ilojobar-sophie.pdf](https://github.com/Sophievanderburg/ilojo-bar/files/8968131/productbiography-ilojobar-sophie.pdf)
+[productbiography-ilojobar-sophie.pdf](https://github.com/Sophievanderburg/ilojo-bar/files/8968145/productbiography-ilojobar-sophie.pdf)
 
 ## Reflection
 
