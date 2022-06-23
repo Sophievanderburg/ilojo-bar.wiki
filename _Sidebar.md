@@ -8,3 +8,7 @@
 
 [Solution](https://github.com/Sophievanderburg/ilojo-bar/wiki/solution)
 
+[Code explanation](https://github.com/Sophievanderburg/ilojo-bar/wiki/code-explanation)
+
+
+
