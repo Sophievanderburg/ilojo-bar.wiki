@@ -18,8 +18,13 @@ If there is internet connection, the service worker caches the rendered content 
 
 <img width="783" alt="Screenshot 2022-06-23 at 14 31 03" src="https://user-images.githubusercontent.com/70900763/175299015-e70a6101-c603-426c-80e5-f23536a9cc8e.png">
 
-# Nodemailer
+# NPM Body-parser
+Body-parser is a middleware to parse the body of an incoming
+request. It parses the body into JSON so I can use the data more
+easily. That data is now available under the ‘req.body’ property. It
+returns an object with the data. This can be sent to Nodemailer.
 
+# NPM Nodemailer
 To use Nodemailer you need a view things in your code:
 - A specific app-password for google account. Nodemailer
 cannot log in with the password you use to log in on your
@@ -37,7 +42,7 @@ service you are working with.
 
 <img width="449" alt="Screenshot 2022-06-23 at 15 39 48" src="https://user-images.githubusercontent.com/70900763/175313037-6502211e-7fa5-461b-acfe-b50d9d803c80.png">
 
-# Npm Multer
+# NPM Multer
 Multer is a middleware for handling the enctype ‘multipart/form- data’. The uploaded files are stored in the ‘req.files’ property.
 
 <img width="631" alt="Screenshot 2022-06-23 at 15 42 46" src="https://user-images.githubusercontent.com/70900763/175313704-c5fa356b-6728-4084-8815-42a2f5cdf581.png">
