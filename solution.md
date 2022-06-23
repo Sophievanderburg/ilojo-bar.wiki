@@ -24,6 +24,8 @@ We have made the choice to make a museum with photos as paintings. This gives mo
 ## Progressive enhancement
 On the send story page, we have added an extra confirm and an alert. We've done this so that people don't accidentally send their story before it's finished. This is what it looks like:
  
+The core functionality (sending your story) still works when the client side javascript fails. If the client side javascript works, the user experience is enhanced.
+
 ### Confirm
 
 <img width="442" alt="Screenshot 2022-06-23 at 15 26 57" src="https://user-images.githubusercontent.com/70900763/175310119-5d227155-bea2-4f1c-a7f3-80ae88e44464.png">
@@ -31,4 +33,7 @@ On the send story page, we have added an extra confirm and an alert. We've done 
 ### Alert
 
 <img width="442" alt="Screenshot 2022-06-23 at 15 27 18" src="https://user-images.githubusercontent.com/70900763/175310181-9c3e9fa6-ccf5-4b59-9848-1087e925cfcb.png">
+
+This also applies to observer. The Intersection Observer API provides a way to asynchronously observe changes in the intersection of a target element with an ancestor element or with a top-level document's viewport. This ensures that the long texts are easier to read for the user. When this disappears, the text can still be read.
+
 
