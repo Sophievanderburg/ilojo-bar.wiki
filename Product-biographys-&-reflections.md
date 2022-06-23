@@ -42,6 +42,14 @@
 <details>
 <summary>Reflection Sophie</summary>
 <h3> Web App from scratch </h3>
+
+<ul> 
+<li> We write consistent and efficient HTML, CSS and JS </li>
+<li> We use an API, made with prismic </li>
+<li> We retrieve the data and manipulate it </li>
+<li> We convert it to structured html </li>
+</ul>
+
 <h3> CSS to the rescue </h3>
 <h3> Progressive Webapps </h3>
 <h3> Browser technologies </h3>
