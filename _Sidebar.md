@@ -10,5 +10,5 @@
 
 [Code explanation](https://github.com/Sophievanderburg/ilojo-bar/wiki/code-explanation)
 
-
+[Product biography & reflections](https://github.com/Sophievanderburg/ilojo-bar/wiki/Product-biographys-&-reflections)
 
