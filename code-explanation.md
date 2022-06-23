@@ -17,3 +17,23 @@ The service worker checks whether the user has an internet connection. When a re
 If there is internet connection, the service worker caches the rendered content in 'html cache'. If the user later returns to de SPA without internet, he can see still the pages he has already visited.
 
 <img width="783" alt="Screenshot 2022-06-23 at 14 31 03" src="https://user-images.githubusercontent.com/70900763/175299015-e70a6101-c603-426c-80e5-f23536a9cc8e.png">
+
+# Nodemailer
+
+To use Nodemailer you need a view things in your code:
+- A specific app-password for google account. Nodemailer
+cannot log in with the password you use to log in on your
+google account. You must create one for it in settings.
+- A transporter: in this variable you tell Nodemailer what
+service you are working with.
+
+<img width="340" alt="Screenshot 2022-06-23 at 15 38 59" src="https://user-images.githubusercontent.com/70900763/175312862-ef752fd6-e3b1-4a23-8df1-8d5f1139a2a9.png">
+ 
+- Info: a variable where you tell Nodemailer how the email has to be set up.
+
+<img width="449" alt="Screenshot 2022-06-23 at 15 39 24" src="https://user-images.githubusercontent.com/70900763/175312958-59c497af-2543-467f-aaa6-ba517a58a57f.png">
+
+- Function to send an email with the info you have declared before.
+
+<img width="449" alt="Screenshot 2022-06-23 at 15 39 48" src="https://user-images.githubusercontent.com/70900763/175313037-6502211e-7fa5-461b-acfe-b50d9d803c80.png">
+
